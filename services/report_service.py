@@ -156,6 +156,12 @@ def get_saving_categories(db: Session, user_id: int):
 
 
 def generate_pie_chart(labels, sizes, title):
+    # matplotlib's pie() crashes with "All wedge sizes are zero" when there's
+    # no data for the period (e.g. a month with no transactions yet).
+    # Return None instead of a chart so the API responds cleanly with no image.
+    if not sizes or sum(sizes) == 0:
+        return None
+
     plt.figure(figsize=(10, 10))
     plt.pie(sizes, labels=labels, autopct='%1.1f%%', startangle=90)
     plt.axis('equal')
