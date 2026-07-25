@@ -1,8 +1,8 @@
 from fastapi import Depends, HTTPException
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.services import user_service, auth_service
-from personal_finance_manager.schemas import UserInDB
+from database import get_db
+from services import user_service, auth_service
+from schemas import UserInDB
 from jose import jwt, JWTError
 
 

@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
-from personal_finance_manager.controllers import user_controller
-from personal_finance_manager.schemas import UserInDB
-from personal_finance_manager.database import get_db
+from controllers import user_controller
+from schemas import UserInDB
+from database import get_db
 from sqlalchemy.orm import Session
 from fastapi.security import OAuth2PasswordBearer
 

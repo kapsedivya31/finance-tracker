@@ -1,14 +1,12 @@
-from personal_finance_manager.schemas import TransactionCreate, TransactionUpdate
+from schemas import TransactionCreate, TransactionUpdate
 from sqlalchemy.orm import Session
-from personal_finance_manager.services import transaction_service, category_service, saving_goal_service
-from personal_finance_manager.schemas import UserInDB
+from services import transaction_service, category_service, saving_goal_service
+from schemas import UserInDB
 from fastapi import HTTPException
-from personal_finance_manager.schemas import TransactionType
+from schemas import TransactionType
 
 
 def create_transaction(transaction: TransactionCreate, current_user: UserInDB, db: Session):
-    #Check category here
-    print(transaction.category)
     category_db = category_service.get_category_id(db, transaction.category, current_user.id)
     if not category_db:
         raise HTTPException(status_code=400, detail="Category not found")

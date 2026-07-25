@@ -1,7 +1,7 @@
 from fastapi import HTTPException
 from sqlalchemy.orm import Session
-from personal_finance_manager.schemas import UserInDB
-from personal_finance_manager.services import report_service
+from schemas import UserInDB
+from services import report_service
 
 
 def get_monthly_report(year: int, month: int, current_user: UserInDB, db: Session):

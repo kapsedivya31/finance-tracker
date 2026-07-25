@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from personal_finance_manager.routes import auth, user, transaction, category, saving_goal, report
-from personal_finance_manager.database import Base, engine
+from routes import auth, user, transaction, category, saving_goal, report
+from database import Base, engine
 
 app = FastAPI()
 

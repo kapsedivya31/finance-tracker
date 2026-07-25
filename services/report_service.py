@@ -2,7 +2,7 @@ from sqlalchemy.orm import Session
 from datetime import date, datetime
 from calendar import monthrange
 from sqlalchemy import func, and_
-from personal_finance_manager.models import Transaction, Category, SavingGoal
+from models import Transaction, Category, SavingGoal
 import matplotlib.pyplot as plt
 import io
 import base64

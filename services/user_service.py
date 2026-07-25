@@ -1,6 +1,6 @@
-from personal_finance_manager.models import User
-from personal_finance_manager.schemas import UserCreate
-from personal_finance_manager.services.auth_service import get_password_hash
+from models import User
+from schemas import UserCreate
+from services.auth_service import get_password_hash
 
 
 def create_user(db, user: UserCreate):

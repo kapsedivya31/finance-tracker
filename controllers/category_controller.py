@@ -1,6 +1,6 @@
-from personal_finance_manager.schemas import CategoryCreate, UserInDB, CategoryUpdate
+from schemas import CategoryCreate, UserInDB, CategoryUpdate
 from sqlalchemy.orm import Session
-from personal_finance_manager.services import category_service, transaction_service
+from services import category_service, transaction_service
 from fastapi import HTTPException
 
 

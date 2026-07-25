@@ -4,9 +4,9 @@ Seed the local SQLite database with a demo user for manual/Postman testing.
 Run with:
     python -m scripts.seed_db
 """
-from personal_finance_manager.database import SessionLocal, Base, engine
-from personal_finance_manager.models import User
-from personal_finance_manager.services.auth_service import get_password_hash
+from database import SessionLocal, Base, engine
+from models import User
+from services.auth_service import get_password_hash
 
 
 def seed():

@@ -3,7 +3,7 @@ from datetime import datetime, timedelta
 from jose import jwt
 from passlib.context import CryptContext
 from dotenv import load_dotenv
-from personal_finance_manager.models import User
+from models import User
 
 load_dotenv()
 

@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from fastapi.security import OAuth2PasswordBearer
-from personal_finance_manager.schemas import Transaction, TransactionCreate, TransactionUpdate
-from personal_finance_manager.database import get_db
-from personal_finance_manager.controllers import user_controller, transaction_controller, category_controller
+from schemas import Transaction, TransactionCreate, TransactionUpdate
+from database import get_db
+from controllers import user_controller, transaction_controller, category_controller
 from typing import List
 
 

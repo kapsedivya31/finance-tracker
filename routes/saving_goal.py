@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.schemas import SavingGoalCreate, SavingGoal, SavingGoalUpdate
-from personal_finance_manager.schemas import UserInDB
-from personal_finance_manager.controllers import saving_goal_controller, user_controller, category_controller
+from database import get_db
+from schemas import SavingGoalCreate, SavingGoal, SavingGoalUpdate
+from schemas import UserInDB
+from controllers import saving_goal_controller, user_controller, category_controller
 from fastapi.security import OAuth2PasswordBearer
 from typing import List
 

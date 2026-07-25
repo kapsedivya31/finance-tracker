@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.controllers import user_controller, category_controller
-from personal_finance_manager.schemas import Category, CategoryCreate, UserInDB, CategoryUpdate
+from database import get_db
+from controllers import user_controller, category_controller
+from schemas import Category, CategoryCreate, UserInDB, CategoryUpdate
 from fastapi.security import OAuth2PasswordBearer
 from typing import List
 

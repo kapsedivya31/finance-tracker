@@ -1,9 +1,9 @@
 from fastapi import Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.services import auth_service, user_service
-from personal_finance_manager.schemas import Token, UserCreate
+from database import get_db
+from services import auth_service, user_service
+from schemas import Token, UserCreate
 from datetime import timedelta
 
 

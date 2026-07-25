@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.controllers import auth_controller
-from personal_finance_manager.schemas import Token, UserCreate
+from database import get_db
+from controllers import auth_controller
+from schemas import Token, UserCreate
 
 router = APIRouter()
 

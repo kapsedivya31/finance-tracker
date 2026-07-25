@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-from personal_finance_manager.schemas import SavingGoalCreate, SavingGoalUpdate
-from personal_finance_manager.models import SavingGoal
-from personal_finance_manager.services import category_service
+from schemas import SavingGoalCreate, SavingGoalUpdate
+from models import SavingGoal
+from services import category_service
 
 
 def create_saving_goal(db: Session, saving_goal: SavingGoalCreate, user_id: int):

@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException, Depends
 from sqlalchemy.orm import Session
-from personal_finance_manager.database import get_db
-from personal_finance_manager.schemas import SavingGoalCreate, UserInDB, SavingGoalUpdate
-from personal_finance_manager.services import saving_goal_service, category_service
+from database import get_db
+from schemas import SavingGoalCreate, UserInDB, SavingGoalUpdate
+from services import saving_goal_service, category_service
 
 
 def create_saving_goal(saving_goal: SavingGoalCreate, current_user: UserInDB, db: Session):

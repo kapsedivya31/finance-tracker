@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-from personal_finance_manager.schemas import TransactionCreate, TransactionUpdate
-from personal_finance_manager.models import Transaction
-from personal_finance_manager.services import category_service
+from schemas import TransactionCreate, TransactionUpdate
+from models import Transaction
+from services import category_service
 
 
 def create_transaction(db: Session, transaction: TransactionCreate, user_id: int):

@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from personal_finance_manager.schemas import CategoryCreate, CategoryUpdate
-from personal_finance_manager.models import Category
+from schemas import CategoryCreate, CategoryUpdate
+from models import Category
 
 
 def create_category(db: Session, category: CategoryCreate, user_id: int):
